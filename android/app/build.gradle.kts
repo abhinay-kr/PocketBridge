@@ -8,7 +8,11 @@ plugins {
 
 android {
     namespace = "com.pocketbridge.android"
-    compileSdk = 36
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 2
+        }
+    }
 
     defaultConfig {
         applicationId = "com.pocketbridge.android"
@@ -37,6 +41,8 @@ android {
         resources {
             excludes += setOf(
                 "META-INF/INDEX.LIST",
+                "META-INF/LICENSE.md",
+                "META-INF/NOTICE.md",
                 "META-INF/versions/9/OSGI-INF/MANIFEST.MF",
             )
         }

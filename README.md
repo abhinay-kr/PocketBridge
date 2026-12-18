@@ -33,7 +33,7 @@ PocketBridge/
 ## Prerequisites
 
 - **macOS:** Swift 6.4+ Command Line Tools (Xcode optional for Developer ID signing/notarization).
-- **Android / Interop CLI:** JDK 21 (Homebrew `openjdk@21`, passed via `JAVA_HOME`), Android SDK (`platform-tools`, `platforms;android-36`, `build-tools;36.0.0`).
+- **Android / Interop CLI:** JDK 21 (Homebrew `openjdk@21`, passed via `JAVA_HOME`), Android SDK (`platform-tools`, `platforms;android-37.2`, `build-tools;37.0.0`).
 
 ```bash
 export JAVA_HOME=/opt/homebrew/opt/openjdk@21
