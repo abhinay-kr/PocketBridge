@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "protocolVersion": 1,
+  "sasVectors": [
+    {
+      "description": "Standard v1 SAS derivation from host/client SHA-256 DER fingerprints and 32-byte base64url pairing token",
+      "hostFingerprint": "sha256:9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08",
+      "clientFingerprint": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "pairingToken": "47DEQpj8HBSa-_TImW-5JCeuQeRkm5NMpJWZG3hSuFU",
+      "expectedDigestHex": "5451482d7f05afbec081d8b6c7cc1b695608f2512656a3ff2ba1d150dc132cc0",
+      "expectedSas": "613037",
+      "expectedFormattedSas": "613-037"
+    }
+  ],
+  "filenameSanitizationVectors": [
+    {
+      "fileId": "f1",
+      "input": "../../etc/passwd",
+      "expected": "passwd"
+    },
+    {
+      "fileId": "f2",
+      "input": "C:\\Users\\alice\\report.pdf",
+      "expected": "report.pdf"
+    },
+    {
+      "fileId": "f3",
+      "input": ".zshrc",
+      "expected": "_.zshrc"
+    },
+    {
+      "fileId": "f4",
+      "input": "..",
+      "expected": "file_f4"
+    },
+    {
+      "fileId": "f5",
+      "input": "invoice\u202Efdp.exe",
+      "expected": "invoicefdp.exe"
+    },
+    {
+      "fileId": "f6",
+      "input": "my:bad*file?.txt",
+      "expected": "my_bad_file_.txt"
+    },
+    {
+      "fileId": "f7",
+      "input": "   hello.png   ",
+      "expected": "hello.png"
+    },
+    {
+      "fileId": "f8",
+      "input": "",
+      "expected": "file_f8"
+    },
+    {
+      "fileId": "f9",
+      "input": "CON.txt",
+      "expected": "_CON.txt"
+    }
+  ],
+  "emptyFileSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

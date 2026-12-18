@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+*.xcuserstate
+DerivedData/
+
+# SwiftPM & app bundle
+macos/.build/
+macos/.swiftpm/
+build/
+
+# Gradle & Android
+android/.gradle/
+android/**/build/
+android/local.properties
+android/.idea/
+*.iml
+.idea/
+
+# Keys, certificates, and local identities
+*.jks
+*.keystore
+*.p12
+*.enc
+*.pem
+*.key
